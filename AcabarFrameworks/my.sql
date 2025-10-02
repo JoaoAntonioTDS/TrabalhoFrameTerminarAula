@@ -1,0 +1,1 @@
+O seu sql vai ser de acordo com seu banco, voce vai fazer.
